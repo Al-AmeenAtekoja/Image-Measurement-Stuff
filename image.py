@@ -132,19 +132,19 @@ if uploaded_file is not None:
     for shape in slide.shapes:
         if shape.name == 'SIQ Discount':
             siq_discount = siq*10
-            update_shape_text(shape,f"{siq_discount:.2f}% of AVE retained")
+            update_shape_text(shape,f"{siq_discount:.2f}% of AVE retained",'yes')
         elif shape.name == 'SIQ Score':
-            update_shape_text(shape,f"FINAL SIQ+ {siq:.3f}")
+            update_shape_text(shape,f"FINAL SIQ+ {siq:.3f}",'yes')
         elif shape.name == 'SIQ Score / 10':
-            update_shape_text(shape, f"AUTOMATED SIQ {siq:.3f}/10")
+            update_shape_text(shape, f"AUTOMATED SIQ {siq:.3f}/10",'yes')
         elif shape.name == 'Formula':
-            update_shape_text(shape, f"({BASE} + (0.03 x {logo_size_perc:.2f}) + (0.15 x {num_logo})) x {round(clutter_factor * 100, 0)}%")
+            update_shape_text(shape, f"({BASE} + (0.03 x {logo_size_perc:.2f}) + (0.15 x {num_logo})) x {round(clutter_factor * 100, 0)}%",'yes')
         elif shape.name == 'df length':
-            update_shape_text(shape, len(image_df))
+            update_shape_text(shape, len(image_df),'yes')
         elif shape.name == 'num logo':
             update_shape_text(shape, num_logo)
         elif shape.name == 'screen perc':
-            update_shape_text(shape, f"{logo_size_perc:.2f}%")  
+            update_shape_text(shape, f"{logo_size_perc:.2f}%",'yes')  
         elif shape.name == 'Image 1': 
             pr.replace_picture(prs.slides[0], uploaded_file, auto_reshape=True)
 
