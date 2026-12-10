@@ -58,7 +58,7 @@ st.markdown("## Image Bounding Box & SIQ Slide Measurement Tool", text_alignment
 
 st.markdown('### Instrcutions')
 st.write(
-    "1. Ensure image is either a .png, .jpeg or .png file.\n"
+    "1. Ensure image is either a .png, .jpeg or .png file. and that the image fits well on the slide othwise it can appear to be very stretched.\n"
     "2. Input the number of logos for the brand you are tracking.\n"
     "3. Draw boxes over the tracked logos then draw boxes over all other logos visible in the picture.\n"
     "4. Then select the Asset Category that best fits the logo.\n"
@@ -159,4 +159,5 @@ if uploaded_file is not None:
         file_name="presentation.pptx",
         mime="application/vnd.openxmlformats-officedocument.presentationml.presentation"
     )
-
+    st.markdown('### Important Information')
+    st.write("When the file is downloaded there should be text next to 'Step 1' that says 'example Rolex'.\n This should be changed to reflect the name of the brand that is being tracked so 'example xxxx'.")
