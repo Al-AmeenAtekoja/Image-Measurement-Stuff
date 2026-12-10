@@ -9,7 +9,7 @@ import pptx_replace as pr
 prs = Presentation('SIQ Methodology 1.pptx')
 slide= prs.slides[0]
 
-def update_shape_text(shape, value):
+def update_shape_text(shape, value, bold):
     """
     Preserve formatting where possible.
     """
@@ -19,6 +19,7 @@ def update_shape_text(shape, value):
     # Best case: existing run with formatting
     if len(p.runs) > 0:
         p.runs[0].text = str(value)
+        p.font.bold =True
 
         # Remove any additional runs that might contain old text
         for run in p.runs[1:]:
@@ -53,7 +54,7 @@ asset_category_dict = {
 "Other":	1.00
 }
 
-st.markdown("## Image Boudning Box & SIQ Slide Measurement Tool", text_alignment='center')
+st.markdown("## Image Bounding Box & SIQ Slide Measurement Tool", text_alignment='center')
 
 st.markdown('### Instrcutions')
 st.write(
