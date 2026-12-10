@@ -142,7 +142,7 @@ if uploaded_file is not None:
         elif shape.name == 'df length':
             update_shape_text(shape, len(image_df),'yes')
         elif shape.name == 'num logo':
-            update_shape_text(shape, num_logo)
+            update_shape_text(shape, num_logo,'yes')
         elif shape.name == 'screen perc':
             update_shape_text(shape, f"{logo_size_perc:.2f}%",'yes')  
         elif shape.name == 'Image 1': 
