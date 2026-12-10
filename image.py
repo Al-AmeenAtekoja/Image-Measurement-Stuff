@@ -56,7 +56,7 @@ asset_category_dict = {
 
 st.markdown("## Image Bounding Box & SIQ Slide Measurement Tool", text_alignment='center')
 
-st.markdown('### Instrcutions')
+st.markdown('### Instructions')
 st.write(
     "1. Ensure image is either a .png, .jpeg or .png file. and that the image fits well on the slide othwise it can appear to be very stretched.\n"
     "2. Input the number of logos for the brand you are tracking.\n"
